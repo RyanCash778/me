@@ -1,8 +1,6 @@
 # Ryan Cash
 
-Cloud Security | Cloud & Kubernetes
-
-Open Source Contributor
+Cloud Security 
 
 ## About
 
